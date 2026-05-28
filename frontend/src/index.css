@@ -1,0 +1,89 @@
+@import "tailwindcss";
+
+@theme {
+  --color-base: #0d1117;
+  --color-panel: #161b22;
+  --color-border: #30363d;
+  --color-primary: #e6edf3;
+  --color-secondary: #8b949e;
+  --color-green: #3fb950;
+  --color-blue: #58a6ff;
+  --color-orange: #f0883e;
+  --color-red: #f85149;
+
+  --font-mono: "JetBrains Mono", "Fira Code", "Cascadia Code", ui-monospace, monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--color-base);
+  color: var(--color-primary);
+  font-family: var(--font-mono);
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+@keyframes progress {
+  0% { width: 20%; }
+  100% { width: 90%; }
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--color-border); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--color-secondary); }
+
+/* Markdown inside AI responses */
+.md-content h1, .md-content h2, .md-content h3 {
+  color: var(--color-primary);
+  margin: 0.6em 0 0.3em;
+}
+.md-content h2 { color: var(--color-blue); font-size: 0.85em; }
+.md-content p { margin: 0.3em 0; }
+.md-content ul, .md-content ol { padding-left: 1.2em; margin: 0.3em 0; }
+.md-content li { margin: 0.15em 0; }
+.md-content code {
+  background: var(--color-base);
+  border: 0.5px solid var(--color-border);
+  border-radius: 3px;
+  padding: 1px 5px;
+  color: #79c0ff;
+  font-size: 0.9em;
+}
+.md-content pre {
+  background: var(--color-base);
+  border: 0.5px solid var(--color-border);
+  border-radius: 6px;
+  padding: 10px 14px;
+  overflow-x: auto;
+  margin: 0.5em 0;
+}
+.md-content pre code {
+  background: none;
+  border: none;
+  padding: 0;
+}
+.md-content table { border-collapse: collapse; font-size: 0.85em; margin: 0.4em 0; }
+.md-content th, .md-content td {
+  border: 0.5px solid var(--color-border);
+  padding: 4px 10px;
+  text-align: left;
+}
+.md-content th { background: var(--color-panel); color: var(--color-primary); }
+.md-content blockquote {
+  border-left: 2px solid var(--color-border);
+  margin: 0.4em 0;
+  padding-left: 0.8em;
+  color: var(--color-secondary);
+}
+.md-content strong { color: var(--color-primary); }
+.md-content a { color: var(--color-blue); text-decoration: none; }

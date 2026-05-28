@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# ChromaDB
+backend/.chromadb/
+
+# Node
+node_modules/
+frontend/dist/
+frontend/.env.local
+
+# Knowledge base history (personal data)
+knowledge-base/.history/
+
+# macOS
+.DS_Store
